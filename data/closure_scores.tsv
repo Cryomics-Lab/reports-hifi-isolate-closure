@@ -1,0 +1,120 @@
+sample	batch	assembly_accession	species	reference_sequence	reference_length	best_replicon	replicon_state	replicon_length	ref_covered	replicon_covered	identity	call	call_coverage_only
+SAMD00084347	batch1	GCA_003402415	Nitratidesulfovibrio sp. HK-II	ENA|AP036014|AP036014.1	4132521	r1_open	open	2407588	0.5826	1.0000	1.00000	open	open
+SAMD00760303	batch1	GCA_041154685	Klebsiella pasteurii	ENA|AP035775|AP035775.1	5897538	r1_closed	closed	5897535	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD00770387	batch1	GCA_040436335	Clostridioides difficile	ENA|AP031492|AP031492.1	4219519	r1_closed	closed	4219519	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD00853012	batch2	GCA_055396045	Mycobacterium avium subsp. hominissuis	ENA|AP038890|AP038890.1	5155927	r1_open	open	2450124	0.4752	1.0000	1.00000	open	open
+SAMD00853012	batch2	GCA_055396045	Mycobacterium avium subsp. hominissuis	ENA|AP038891|AP038891.1	456679	r4_open	open	420574	0.9209	1.0000	0.99999	open	open
+SAMD00853012	batch2	GCA_055396045	Mycobacterium avium subsp. hominissuis	ENA|AP038892|AP038892.1	199950	r5_open	open	199680	0.9986	1.0000	0.99999	open	open
+SAMD00853012	batch2	GCA_055396045	Mycobacterium avium subsp. hominissuis	ENA|AP038893|AP038893.1	12893	-	-	-	0	0	0	open	open
+SAMD00884275	batch2	GCA_055381525	Acinetobacter baumannii	ENA|AP043679|AP043679.1	3991118	r1_open	open	3771844	0.9451	1.0000	1.00000	open	open
+SAMD00884275	batch2	GCA_055381525	Acinetobacter baumannii	ENA|AP043680|AP043680.1	73028	r3_closed	closed	73028	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD00884275	batch2	GCA_055381525	Acinetobacter baumannii	ENA|AP043682|AP043682.1	13096	-	-	-	0	0	0	open	open
+SAMD00884275	batch2	GCA_055381525	Acinetobacter baumannii	ENA|AP043681|AP043681.1	18839	-	-	-	0	0	0	open	open
+SAMD00884276	batch1	GCA_055381115	Acinetobacter baumannii	ENA|AP043683|AP043683.1	3992167	r1_open	open	3773056	0.9451	1.0000	1.00000	open	open
+SAMD00884276	batch1	GCA_055381115	Acinetobacter baumannii	ENA|AP043684|AP043684.1	73028	r3_closed	closed	73028	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD00884276	batch1	GCA_055381115	Acinetobacter baumannii	ENA|AP043686|AP043686.1	13096	-	-	-	0	0	0	open	open
+SAMD00884276	batch1	GCA_055381115	Acinetobacter baumannii	ENA|AP043685|AP043685.1	18839	-	-	-	0	0	0	open	open
+SAMD00887398	batch1	GCA_055392075	Anaerosalibacter bizertensis	ENA|AP042468|AP042468.1	2622249	r1_closed	closed	2622249	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD01579732	batch1	GCA_055388465	Mycobacterium avium subsp. hominissuis	ENA|AP042353|AP042353.1	5212904	r1_open	open	1463416	0.2761	0.9836	1.00000	open	open
+SAMD01579732	batch1	GCA_055388465	Mycobacterium avium subsp. hominissuis	ENA|AP042354|AP042354.1	39898	r12_closed	closed	39898	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMD01579732	batch1	GCA_055388465	Mycobacterium avium subsp. hominissuis	ENA|AP042355|AP042355.1	18294	r15_closed	closed	18292	0.9999	1.0000	1.00000	closed_correct	closed_correct
+SAMD01579732	batch1	GCA_055388465	Mycobacterium avium subsp. hominissuis	ENA|AP042356|AP042356.1	17729	r16_closed	closed	17729	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMEA110232938	batch2	GCA_945909635	Clostridioides difficile	ENA|OX246691|OX246691.1	132414	r2_closed	closed	132414	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMEA110232938	batch2	GCA_945909635	Clostridioides difficile	ENA|OX246692|OX246692.1	59572	r3_closed	closed	59572	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMEA110232938	batch2	GCA_945909635	Clostridioides difficile	ENA|OX246690|OX246690.1	4169505	r1_closed	closed	4169558	1.0000	0.9999	0.99999	closed_correct	closed_correct
+SAMEA117481815	batch1	GCA_977946915	Escherichia coli	ENA|OZ377545|OZ377545.1	147272	r2_closed	closed	147272	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMEA117481815	batch1	GCA_977946915	Escherichia coli	ENA|OZ377546|OZ377546.1	4960040	r1_closed	closed	4960040	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMEA117481836	batch2	GCA_977946695	Escherichia coli	OZ377492.1	4798391	r1_closed	closed	4798398	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN03785589	batch1	GCA_003315775	Megasphaera hexanoica	ENA|CP011940|CP011940.1	2877851	r1_closed	closed	2882544	0.9998	0.9998	0.99815	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|CM129579|CM129579.1	4880335	r1_closed	closed	4880335	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|JBRFPE010000001|JBRFPE010000001.1	4880335	r1_closed	closed	4880335	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|JBRFPE010000002|JBRFPE010000002.1	980155	r2_closed	closed	980155	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|JBRFPE010000003|JBRFPE010000003.1	577014	r3_closed	closed	577014	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|JBRFPE010000004|JBRFPE010000004.1	534903	r4_closed	closed	534903	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457335	batch1	GCA_052947375	Rhizobium leguminosarum	ENA|JBRFPE010000005|JBRFPE010000005.1	407273	r5_closed	closed	407273	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN04457362	batch2	GCA_052946855	Rhizobium leguminosarum	CM129553.1	4851806	r1_closed	closed	4851804	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN04457362	batch2	GCA_052946855	Rhizobium leguminosarum	JBRFOD010000002.1	1197408	r2_closed	closed	1197408	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN04457362	batch2	GCA_052946855	Rhizobium leguminosarum	JBRFOD010000003.1	589880	r3_closed	closed	589880	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN04457362	batch2	GCA_052946855	Rhizobium leguminosarum	JBRFOD010000004.1	576874	r4_closed	closed	576874	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN04457362	batch2	GCA_052946855	Rhizobium leguminosarum	JBRFOD010000005.1	319579	r5_closed	closed	319579	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN06292591	batch2	GCA_021442415	Streptomyces sp. MH191	ENA|CP150879|CP150879.1	7102631	r1_open	open	6199352	0.8728	1.0000	1.00000	open	open
+SAMN06292591	batch2	GCA_021442415	Streptomyces sp. MH191	ENA|CP150880|CP150880.1	90473	r2_closed	closed	90473	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN15089895	batch1	GCA_021696955	Geobacillus thermodenitrificans	ENA|CP133461|CP133461.1	3755826	r1_closed	closed	3753976	1.0000	1.0000	0.99884	closed_correct	closed_correct
+SAMN34073266	batch2	GCA_029690065	Arthrobacter sp. Y-9	ENA|CP121463|CP121463.1	3573060	r1_closed	closed	3573117	1.0000	1.0000	0.99998	closed_correct	closed_correct
+SAMN35997832	batch2	GCA_044058165	Rickettsia rickettsii	CP130456.1	1287869	r1_closed	closed	1287869	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN36699634	batch2	GCA_040314805	Trinickia caryophylli	ENA|CP131477|CP131477.1	4294889	r1_closed	closed	4296244	1.0000	1.0000	0.99968	closed_correct	closed_correct
+SAMN36699634	batch2	GCA_040314805	Trinickia caryophylli	ENA|CP131478|CP131478.1	2294360	r2_closed	closed	2295046	1.0000	1.0000	0.99970	closed_correct	closed_correct
+SAMN36905461	batch2	GCA_030758275	Clostridium butyricum	ENA|CP132344|CP132344.1	3806640	r1_closed	closed	3806639	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN36905461	batch2	GCA_030758275	Clostridium butyricum	ENA|CP132346|CP132346.1	8060	r3_candidate	candidate	8068	1.0000	1.0000	1.00000	candidate_ok	candidate_ok
+SAMN36905461	batch2	GCA_030758275	Clostridium butyricum	ENA|CP132345|CP132345.1	794389	r2_closed	closed	794389	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN37472091	batch2	GCA_032248735	Moraxella sp. DOX410	ENA|CP135138|CP135138.1	2399733	r1_closed	closed	2399733	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN37472091	batch2	GCA_032248735	Moraxella sp. DOX410	ENA|CP135139|CP135139.1	70594	r2_closed	closed	70594	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN37472091	batch2	GCA_032248735	Moraxella sp. DOX410	ENA|CP135140|CP135140.1	62413	r3_closed	closed	62413	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN37472091	batch2	GCA_032248735	Moraxella sp. DOX410	ENA|CP135141|CP135141.1	56226	r4_closed	closed	56226	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN37472091	batch2	GCA_032248735	Moraxella sp. DOX410	ENA|CP135142|CP135142.1	11278	r5_candidate	candidate	22362	1.0000	0.9999	0.99528	open	candidate_ok
+SAMN38562699	batch2	GCA_034424685	Agrobacterium tumefaciens	ENA|CP139997|CP139997.1	2954609	r1_closed	closed	2954609	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN38562699	batch2	GCA_034424685	Agrobacterium tumefaciens	ENA|CP139998|CP139998.1	2058540	r2_open	open	2058537	1.0000	1.0000	1.00000	open	open
+SAMN38562699	batch2	GCA_034424685	Agrobacterium tumefaciens	ENA|CP139999|CP139999.1	410809	r3_closed	closed	410809	1.0000	1.0000	0.99999	closed_correct	closed_correct
+SAMN38562714	batch2	GCA_034424645	Bordetella avium	ENA|CP139969|CP139969.1	3721798	r1_closed	closed	3764368	1.0000	0.9977	0.99996	closed_wrong	closed_correct
+SAMN38562717	batch2	GCA_034424375	Paraburkholderia kururiensis	ENA|CP139965|CP139965.1	6677280	r1_closed	closed	6677282	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN38562717	batch2	GCA_034424375	Paraburkholderia kururiensis	ENA|CP139966|CP139966.1	34429	r2_closed	closed	34429	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN38562718	batch2	GCA_034424605	Stenotrophomonas maltophilia	ENA|CP139964|CP139964.1	5004263	r1_closed	closed	5004264	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN40251001	batch2	GCA_051127025	Xanthomonas arboricola pv. pruni	CP147504.1	5080582	r1_candidate	candidate	5080582	1.0000	1.0000	1.00000	candidate_ok	NA
+SAMN40251001	batch2	GCA_051127025	Xanthomonas arboricola pv. pruni	CP147503.1	41103	-	-	-	0	0	0	open	NA
+SAMN40702978	batch2	GCA_051107055	Streptococcus oralis subsp. tigurinus	ENA|CP151631|CP151631.1	1967320	r1_closed	closed	1965690	0.9997	1.0000	0.99972	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174138|CP174138.1	3104276	r1_closed	closed	3104276	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174139|CP174139.1	253155	r2_closed	closed	253155	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174140|CP174140.1	230595	r3_closed	closed	202435	0.8779	1.0000	1.00000	closed_wrong	closed_wrong
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174141|CP174141.1	187755	r4_closed	closed	187755	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174142|CP174142.1	159648	r5_closed	closed	159648	1.0000	1.0000	0.99998	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174143|CP174143.1	26455	r7_closed	closed	26455	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174144|CP174144.1	12208	r9_closed	closed	12208	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174146|CP174146.1	11944	r10_closed	closed	11944	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174147|CP174147.1	8479	-	-	-	0	0	0	open	open
+SAMN44473628	batch2	GCA_046042675	Paracoccus marcusii	ENA|CP174145|CP174145.1	6659	r8_closed	closed	13318	1.0000	1.0000	1.00000	closed_wrong	closed_correct
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183925.1	2995230	r1_closed	closed	3025570	0.9999	0.9999	0.98994	closed_wrong	NA
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183926.1	1051786	r2_closed	closed	1051815	0.9999	0.9999	0.99993	closed_correct	NA
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183927.1	236356	r3_closed	closed	236356	1.0000	1.0000	0.99991	closed_correct	NA
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183928.1	209190	r4_closed	closed	209189	1.0000	1.0000	0.99990	closed_correct	NA
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183929.1	113993	r5_closed	closed	113993	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN45230899	batch2	GCA_048585415	Cereibacter azotoformans	CP183930.1	77184	r6_closed	closed	77173	0.9999	1.0000	0.99991	closed_correct	NA
+SAMN45944935	batch2	GCA_046605405	Pseudomonas aeruginosa	ENA|CP176811|CP176811.1	6734315	r1_closed	closed	6734312	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN46167958	batch2	GCA_047521145	Terrisphaera buseokensis	ENA|CM134186|CM134186.1	7182153	r1_closed	closed	7182153	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN46167958	batch2	GCA_047521145	Terrisphaera buseokensis	ENA|JBKOKE020000001|JBKOKE020000001.1	7182153	r1_closed	closed	7182153	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN46560526	batch2	GCA_055535885	Staphylococcus epidermidis	ENA|CP180449|CP180449.1	2431944	r1_closed	closed	2432179	1.0000	1.0000	0.99990	closed_correct	closed_correct
+SAMN46560526	batch2	GCA_055535885	Staphylococcus epidermidis	ENA|CP180450|CP180450.1	25636	r2_closed	closed	25636	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN47297024	batch2	GCA_051048065	Xylella fastidiosa	ENA|CP184349|CP184349.1	2524893	r1_closed	closed	2524891	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN48871390	batch2	GCA_051800425	Pediococcus damnosus	ENA|CP196554|CP196554.1	2110416	r1_closed	closed	2110416	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN48871390	batch2	GCA_051800425	Pediococcus damnosus	ENA|CP196555|CP196555.1	71111	r2_closed	closed	71111	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN48871390	batch2	GCA_051800425	Pediococcus damnosus	ENA|CP196556|CP196556.1	35865	r4_closed	closed	21672	0.6042	1.0000	0.99954	closed_wrong	closed_wrong
+SAMN48871390	batch2	GCA_051800425	Pediococcus damnosus	ENA|CP196557|CP196557.1	30645	r3_closed	closed	30645	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN48949116	batch2	GCA_051062895	Billgrantia sp. C5P2	ENA|CM128542|CM128542.1	4762915	r1_candidate	candidate	4762919	1.0000	1.0000	1.00000	candidate_ok	candidate_ok
+SAMN48949116	batch2	GCA_051062895	Billgrantia sp. C5P2	ENA|JBPFSH020000001|JBPFSH020000001.1	4762915	r1_candidate	candidate	4762919	1.0000	1.0000	1.00000	candidate_ok	candidate_ok
+SAMN50553626	batch2	GCA_052071195	Latilactobacillus sakei	ENA|CM125432|CM125432.1	1954753	r1_closed	closed	1954753	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN50553626	batch2	GCA_052071195	Latilactobacillus sakei	ENA|JBQGPZ010000001|JBQGPZ010000001.1	1954753	r1_closed	closed	1954753	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN50553626	batch2	GCA_052071195	Latilactobacillus sakei	ENA|JBQGPZ010000002|JBQGPZ010000002.1	72904	r2_candidate	candidate	72078	0.9887	1.0000	0.99999	open	open
+SAMN50736752	batch2	GCA_057812125	Curtobacterium sp. ABR8	ENA|CM173818|CM173818.1	3951737	r1_candidate	candidate	3951739	1.0000	1.0000	1.00000	candidate_ok	candidate_ok
+SAMN50774087	batch2	GCA_052237435	Enterobacter asburiae	ENA|CM199091|CM199091.1	4845298	r1_closed	closed	4845298	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN51209286	batch2	GCA_053568005	Virgibacillus sp. KFRI-KCUT25010	ENA|CP199871|CP199871.1	3776343	r1_candidate	candidate	3776385	1.0000	1.0000	0.99999	candidate_ok	candidate_ok
+SAMN52031148	batch2	GCA_054165765	Roseomonas sp. WA12	CM135108.1	4787499	r1_closed	closed	4787498	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN52031148	batch2	GCA_054165765	Roseomonas sp. WA12	JBSTUI010000002.1	731044	r2_closed	closed	731044	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN52031148	batch2	GCA_054165765	Roseomonas sp. WA12	JBSTUI010000003.1	219984	r3_closed	closed	219984	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN52031148	batch2	GCA_054165765	Roseomonas sp. WA12	JBSTUI010000004.1	44809	r4_closed	closed	44809	1.0000	1.0000	1.00000	closed_correct	NA
+SAMN55000144	batch2	GCA_054949225	Rhodococcus aetherivorans	ENA|CM143093|CM143093.1	5908370	r1_closed	closed	5908371	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN55000144	batch2	GCA_054949225	Rhodococcus aetherivorans	ENA|JBUDIC010000001|JBUDIC010000001.1	5908370	r1_closed	closed	5908371	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN55000144	batch2	GCA_054949225	Rhodococcus aetherivorans	ENA|JBUDIC010000002|JBUDIC010000002.1	151215	r2_closed	closed	180818	1.0000	0.8363	1.00000	closed_wrong	closed_wrong
+SAMN55000144	batch2	GCA_054949225	Rhodococcus aetherivorans	ENA|JBUDIC010000003|JBUDIC010000003.1	74484	r2_closed	closed	180818	1.0000	0.4119	1.00000	closed_wrong	closed_wrong
+SAMN55939007	batch2	GCA_059684985	Methylomonas sp. Uni0014	ENA|CM185046|CM185046.1	4293207	r1_closed	closed	4293207	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN55939007	batch2	GCA_059684985	Methylomonas sp. Uni0014	ENA|JBVPZJ010000001|JBVPZJ010000001.1	4293207	r1_closed	closed	4293207	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN56344110	batch2	GCA_057815475	Cellvibrio sp. 25HG11W-0	ENA|CM174230|CM174230.1	4901983	r1_open	open	4872933	0.9972	1.0000	0.99684	open	open
+SAMN60430692	batch2	GCA_057837225	Acidisoma sibiricum	ENA|CM174445|CM174445.1	3925831	r1_closed	closed	3925831	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN60430692	batch2	GCA_057837225	Acidisoma sibiricum	ENA|JBYQFD010000001|JBYQFD010000001.1	3925831	r1_closed	closed	3925831	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN60430692	batch2	GCA_057837225	Acidisoma sibiricum	ENA|JBYQFD010000002|JBYQFD010000002.1	577300	r2_closed	closed	577300	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN60430692	batch2	GCA_057837225	Acidisoma sibiricum	ENA|JBYQFD010000003|JBYQFD010000003.1	19537	-	-	-	0	0	0	open	open
+SAMN61118824	batch2	GCA_059579525	Neobacillus sp. BP17	ENA|CM184198|CM184198.1	5746880	r1_closed	closed	5746880	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN61118919	batch2	GCA_059294425	Amycolatopsis oliviviridis	ENA|CM181229|CM181229.1	9475077	r1_closed	closed	9475077	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN61118919	batch2	GCA_059294425	Amycolatopsis oliviviridis	ENA|JCAELG010000001|JCAELG010000001.1	9475077	r1_closed	closed	9475077	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN61286229	batch2	GCA_059552425	Limosilactobacillus fermentum	ENA|CM183912|CM183912.1	2000579	r1_closed	closed	2000579	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN62918970	batch2	GCA_061533385	Bacillus halotolerans	ENA|CM196654|CM196654.1	4158773	r1_closed	closed	4158772	1.0000	1.0000	1.00000	closed_correct	closed_correct
+SAMN63117215	batch2	GCA_062029545	Serratia nematodiphila	ENA|CM200292|CM200292.1	5221101	r1_closed	closed	5221270	1.0000	1.0000	0.99996	closed_correct	closed_correct
+SAMN64705369	batch2	GCA_062097516	Halomonas smyrnensis	CM208879.1	3744136	-	-	-	0	0	0	open	NA
