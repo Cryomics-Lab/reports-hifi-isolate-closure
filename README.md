@@ -52,8 +52,13 @@ The length test changed three calls:
 
 ## Limits
 
-- No comparison against Flye alone is included for all 50 isolates. On the first 34, Flye alone closed
-  about as many chromosomes as the closer, so a gain over Flye is not shown.
+- No comparison against Flye alone is included for all 50 isolates. The first 34 isolates were compared
+  with an earlier closer version and the coverage-only scorer:
+  - Flye alone closed 27 of 34 chromosomes correctly.
+  - The closer on Flye's graph closed 26, and left 2 as candidates.
+  - The closer kept fewer plasmids (16 vs 21 of 32 in one batch).
+
+  So no gain over Flye is shown.
 - Isolates were chosen because a finished genome exists. They may be easier than typical isolates.
 - A single circle per replicon is scored. Base-level accuracy is reported but not judged.
 
